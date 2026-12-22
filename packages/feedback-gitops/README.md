@@ -100,4 +100,4 @@ AGENT_CHANGE_REQUEST_WORKER_URL=https://feedback-gitops-thoughts.andrei-kokoev.w
 
 Earlier grants remain valid. The earlier packages/feedback-gitops/package.json identified that package as MIT. Preserve earlier MIT grants and all upstream notices, including the Vue notices in the widget bundle.
 
-MITNC-1.0 applies to eligible material. See LICENSE and LICENSE-NOTICES.txt in the repository root.
+MITNC-1.0 applies to eligible material. See LICENSE and NOTICE in the repository root.

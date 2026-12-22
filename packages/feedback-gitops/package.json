@@ -5,6 +5,7 @@
   "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "files": [
+    "NOTICE",
     "dist",
     "public"
   ],
