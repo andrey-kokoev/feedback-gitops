@@ -95,3 +95,9 @@ Fallback mode via public URL is still supported with:
 ```env
 AGENT_CHANGE_REQUEST_WORKER_URL=https://feedback-gitops-thoughts.andrei-kokoev.workers.dev
 ```
+
+## License scope
+
+Earlier grants remain valid. The earlier packages/feedback-gitops/package.json identified that package as MIT. Preserve earlier MIT grants and all upstream notices, including the Vue notices in the widget bundle. Policy B does not apply to Vue or other third-party code.
+
+Policy B applies to qualifying new contributions only. It excludes Anthropic and prohibits direct or indirect submission of covered material to Anthropic services, including Claude and Claude Code. See [LICENSE](LICENSE) for terms and exceptions.
