@@ -98,6 +98,6 @@ AGENT_CHANGE_REQUEST_WORKER_URL=https://feedback-gitops-thoughts.andrei-kokoev.w
 
 ## License scope
 
-Earlier grants remain valid. The earlier packages/feedback-gitops/package.json identified that package as MIT. Preserve earlier MIT grants and all upstream notices, including the Vue notices in the widget bundle. Policy B does not apply to Vue or other third-party code.
+Earlier grants remain valid. The earlier packages/feedback-gitops/package.json identified that package as MIT. Preserve earlier MIT grants and all upstream notices, including the Vue notices in the widget bundle.
 
-Policy B applies to qualifying new contributions only. It excludes Anthropic and prohibits direct or indirect submission of covered material to Anthropic services, including Claude and Claude Code. See [LICENSE](LICENSE) for terms and exceptions.
+MITNC-1.0 applies to eligible material. See LICENSE and LICENSE-NOTICES.txt in the repository root.
